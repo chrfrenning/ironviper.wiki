@@ -1,5 +1,3 @@
-# Data Model
-
 ### Goals
 
 * Source independent. Files can be 1) ingested to a centralized repository or 2) linked from other sources, e.g. Dropbox, Onedrive
