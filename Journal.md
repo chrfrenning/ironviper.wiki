@@ -1,0 +1,35 @@
+Sooo... here we are 👍 It's 2020 and there is still no real solution for professional photographers for storing their photos. Lots of home-cooked solutions and a very fragmented commercial market - and few great software's not driven by subscription fees. Over the years, most providers have been through turbulent times and many have disappeared. 
+
+Probably the most reliable provider is Dropbox and the other cloud drives. But, some of them don't really scale to the amounts of storage needed by professional photographers, and there are aspects that make the solutions less ideal for navigating large libraries. My conclusion: there is something to be desired. And... the most important question is:
+
+__Who can you trust to store your valuable photos? And how much are you willing to pay?__
+
+My goal with this project is to provide a solution for amateur and professional photographers, at least those with some extra enthusiasm and technical savviness. First and foremost focusing on __keeping costs low__. Using low-cost cloud storage, serverless processing, and self-hosting there is no business model between you and the hyperscale cloud provider, and you keep full control of your data. All open source, completely free for you to use (apart from the storage and processing costs, that is).
+
+I am not solving the workflow puzzle from camera to developed image. There's good software for that (subscribe to Adobe!). I am aiming at the next step: where should you stuff your photos to secure them for eternity? (And probably other features too, come to think of it 😉 Let's see what time permits.)
+
+## 22 June 2020
+__Status:__ Quite some days of work has gone into this, and it is far from something others can use yet. (I started this work about a year ago, but have had little time to pull all the pieces together.) Individual components work and form a basic system. It is possible to deploy needed infrastructure in Azure, and if you can manually ingest files and run the container image, you will have a system that detects newly ingested files, picks them up, creates thumbnails and previews, and extracts exif and xmp metadata. Nothing to show what has happened though - no app, no website.
+
+__Story:__ I'm designing ironviper for running on Azure. The reason is that I know Azure in-depth, so I can move faster than on other cloud platforms. Also, the free offer is quite generous which allows you to run a test with no real cost, and the Azure Shell is a great experience for installing the software. After all, this project turns into more of an old-school "download, install, and run" software experience than a modern-world software as a service. The world has changed quite a bit lately, so it will be awesome anyway! 😸 
+
+I have not considered multi-cloud at this time. The tech available for running seamlessly across clouds will have higher runtime costs than services I can choose now that I'm thinking Azure only. Who knows, things may change in the future, or someone may chip in and help me port. This is OSS after all. 
+
+Programming-language wise I am keeping to dynamic languages, python for the (very) back-end, javascript (frontend and API) and shell scripts (for deployment). Let's see how far this takes me.
+
+## 24 June 2020
+__Status:__ The converter is containerized and ready to go, but with support for basic file formats only. Read: it does not support RAW files. It does not support other color-spaces than RGB. It does not support other file types than JPEG 👎 . It will improve in the future.
+
+__Story:__ I discovered that the Python docker images are fairly big. My little converter that uses built-in ImageMagick and python comes out at a whopping 900+ Megabytes. I would like to see a smaller container, given that we will be scaling them up and down pretty quickly as files are ingested. I might have to port the converter code to another language to get the container smaller. GoLang could be an option, or Javascript on Node.JS. However, that is not important at the moment, much more important to focus on features. So putting this in the drawer for now.
+
+## 25 June 2020
+__Status:__ I am writing this one day early, since it is so late in the day. I wanted to use Azure Static WebApps for this project. Easy and cool, global distribution with failover, support for Javascript serverless functions. However, that does not fly. Changing to hosting straight from the storage account and a separate serverless functions app. Read the Story for details.
+
+__Story:__ Azure Static WebApps requires a GitHub repository to deploy from. I want ironviper to deploy nicely and automatically also for non-developers. A requirement is that the user can execute a single command line from the [Azure Shell](https://shell.azure.com/) to setup the entire system in their Azure tenant. Azure Static WebApps require GitHub actions to work, and that would force a user to fork the branch. I don't see this as a viable option, and will change route to use static web hosting directly from the storage account and a separate Azure Functions backend on the consumption plan. This will keep cost to 0 when no traffic (apart from the storage required to store the files themselves).
+
+Note to self: If you choose .NET Core for the API, you can deploy that in a container on any cloud. Could still run on the Free plan in Azure Web App. However atm I consider Functions on the Consumption plan a better option as it will scale indefinitely without any deliberate action from the admin.
+
+## 26 June 2020
+__Status:__ This keeps puzzling me: __WHERE__ do photographers store their files today? Dropbox? Onedrive? S3? Flickr? Harddrives?
+
+__Story:__ In many parts of the world, uploading to the internet is slow. That means it doesn't work as a part of the primary, sequential workflow of a busy photographer. Dropbox and the other syncing tools have more or less solved this. Place your files somewhere (straight from the SD-Card), and the upload happens in the background over hours (or days!). So the next question puzzling me is: How important is integration with services like this?
