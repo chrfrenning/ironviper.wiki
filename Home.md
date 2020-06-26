@@ -7,4 +7,4 @@ For the full story, read the [Journal](Journal).
 
 # Architectural Documentation
 
-1. [Data Model](Data Model): The data model is a key concept in a system like this, and there are many considerations and possibly tradeoffs. 
+1. [Data-Model](Data Model): The data model is a key concept in a system like this, and there are many considerations and possibly tradeoffs. 
