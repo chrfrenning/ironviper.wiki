@@ -5,6 +5,10 @@ Mostly architectural documentation for now to help me remember why I built it th
 
 For the full story, read the [Journal](Journal).
 
-# Architectural Documentation
+## Architectural Documentation
 
 1. [Data Model](Data-Model): The data model is a key concept in a system like this, and there are many considerations and possibly tradeoffs.
+
+## Developer Documentation
+
+Do you want to dive into the code or consider contributing to the project? Read the [Developer Documentation](Developer-Documentation).
