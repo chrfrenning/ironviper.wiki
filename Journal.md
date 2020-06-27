@@ -19,6 +19,8 @@ Should we use and deploy a CDN right away? Definitely beneficial to have this fr
 
 First working session of the day: Completed creation and deployment of static website, the function and a working GetVersion function call. Next step is proxying the static website and adding routes to expose file information through the api.
 
+Note to self: Fun to run 'sudo docker run --rm -v $(pwd):/code khor/git-hours' in the repo. This gives a _very conservative_ estimate of number of hours spent on this project. 🕙 
+
 
 ## 26 June 2020
 __Status:__ This keeps puzzling me: __WHERE__ do photographers store their files today? Dropbox? Onedrive? S3? Flickr? Harddrives?
