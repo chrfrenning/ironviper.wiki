@@ -13,7 +13,11 @@ This journal is in reverse chronological order. For the full story, go to the bo
 ## 27 June 2020
 __Status:__ Added some sample files and ingest them when setup is done to test the system. Fixed a couple configuration loading bugs. Reversed the order of this journal. Restarting frontend and API scaffolding. Is python a better language for the API than javascript? #thoughts Working on deciding infrastructure for the frontend and API.
 
-__Story:__ Do static web hosting from azure storage accounts support routes? Nope, it doesn't. ❌ Can we switch to app service? Well, the free plan does not scale out. This means a site with varying usage (e.g. a very busy month vs many very silent months) accumulate fixed cost. ❌ And the new, in-preview static web app service would be ideal, but requires a github repository we can write to. #notideal The solution for the API and Website seems to be the Azure Functions Consumption Plan + Proxies + Storage Account Static Web Hosting. ✔️ 
+__Story:__ Do static web hosting from azure storage accounts support routes? Nope, it doesn't. ❌ Can we switch to app service? Well, the free plan does not scale out. This means a site with varying usage (e.g. a very busy month vs many very silent months) accumulate fixed cost. ❌ And the new, in-preview static web app service would be ideal, but requires a github repository we can write to. #notideal The solution for the API and Website seems to be the Azure Functions Consumption Plan + Proxies + Storage Account Static Web Hosting. ✔️ This means we can also use other triggers for the API functions, such as timers and events, which will help us with system maintenance (and I think also a requirement for scaling the conversion containers). Happy with this 😸 
+
+Should we use and deploy a CDN right away? Definitely beneficial to have this from the start for testing purposes, that way it will be integrated and tested all through the development process. On the other side, it is easy to add a CDN later, and most users won't need one. For now, I leave out the added complexity, also because it will add to the runtime cost of the solution. Keeping to the goal of keeping costs as low as possible.
+
+First working session of the day: Completed creation and deployment of static website, the function and a working GetVersion function call. Next step is proxying the static website and adding routes to expose file information through the api.
 
 
 ## 26 June 2020
