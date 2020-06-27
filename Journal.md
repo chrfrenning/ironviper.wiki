@@ -8,19 +8,19 @@ My goal with this project is to provide a solution for amateur and professional 
 
 I am not solving the workflow puzzle from camera to developed image. There's good software for that (subscribe to Adobe!). I am aiming at the next step: where should you stuff your photos to secure them for eternity? (And probably other features too, come to think of it 😉 Let's see what time permits.)
 
-## 22 June 2020
-__Status:__ Quite some days of work has gone into this, and it is far from something others can use yet. (I started this work about a year ago, but have had little time to pull all the pieces together.) Individual components work and form a basic system. It is possible to deploy needed infrastructure in Azure, and if you can manually ingest files and run the container image, you will have a system that detects newly ingested files, picks them up, creates thumbnails and previews, and extracts exif and xmp metadata. Nothing to show what has happened though - no app, no website.
+This journal is in reverse chronological order. For the full story, go to the bottom and read the section by section upwards.
 
-__Story:__ I'm designing ironviper for running on Azure. The reason is that I know Azure in-depth, so I can move faster than on other cloud platforms. Also, the free offer is quite generous which allows you to run a test with no real cost, and the Azure Shell is a great experience for installing the software. After all, this project turns into more of an old-school "download, install, and run" software experience than a modern-world software as a service. The world has changed quite a bit lately, so it will be awesome anyway! 😸 
+## 27 June 2020
+__Status:__ Added some sample files and ingest them when setup is done to test the system. Fixed a couple configuration loading bugs. Reversed the order of this journal. Restarting frontend and API scaffolding. Is python a better language for the API than javascript? #thoughts Working on deciding infrastructure for the frontend and API.
 
-I have not considered multi-cloud at this time. The tech available for running seamlessly across clouds will have higher runtime costs than services I can choose now that I'm thinking Azure only. Who knows, things may change in the future, or someone may chip in and help me port. This is OSS after all. 
+__Story:__ Do static web hosting from azure storage accounts support routes? Nope, it doesn't. ❌ Can we switch to app service? Well, the free plan does not scale out. This means a site with varying usage (e.g. a very busy month vs many very silent months) accumulate fixed cost. ❌ And the new, in-preview static web app service would be ideal, but requires a github repository we can write to. #notideal The solution for the API and Website seems to be the Azure Functions Consumption Plan + Proxies + Storage Account Static Web Hosting. ✔️ 
 
-Programming-language wise I am keeping to dynamic languages, python for the (very) back-end, javascript (frontend and API) and shell scripts (for deployment). Let's see how far this takes me.
 
-## 24 June 2020
-__Status:__ The converter is containerized and ready to go, but with support for basic file formats only. Read: it does not support RAW files. It does not support other color-spaces than RGB. It does not support other file types than JPEG 👎 . It will improve in the future.
+## 26 June 2020
+__Status:__ This keeps puzzling me: __WHERE__ do photographers store their files today? Dropbox? Onedrive? S3? Flickr? Harddrives?
 
-__Story:__ I discovered that the Python docker images are fairly big. My little converter that uses built-in ImageMagick and python comes out at a whopping 900+ Megabytes. I would like to see a smaller container, given that we will be scaling them up and down pretty quickly as files are ingested. I might have to port the converter code to another language to get the container smaller. GoLang could be an option, or Javascript on Node.JS. However, that is not important at the moment, much more important to focus on features. So putting this in the drawer for now.
+__Story:__ In many parts of the world, uploading to the internet is slow. That means it doesn't work as a part of the primary, sequential workflow of a busy photographer. Dropbox and the other syncing tools have more or less solved this. Place your files somewhere (straight from the SD-Card), and the upload happens in the background over hours (or days!). So the next question puzzling me is: How important is integration with services like this?
+
 
 ## 25 June 2020
 __Status:__ I am writing this one day early, since it is so late in the day. I wanted to use Azure Static WebApps for this project. Easy and cool, global distribution with failover, support for Javascript serverless functions. However, that does not fly. Changing to hosting straight from the storage account and a separate serverless functions app. Read the Story for details.
@@ -29,7 +29,18 @@ __Story:__ Azure Static WebApps requires a GitHub repository to deploy from. I w
 
 Note to self: If you choose .NET Core for the API, you can deploy that in a container on any cloud. Could still run on the Free plan in Azure Web App. However atm I consider Functions on the Consumption plan a better option as it will scale indefinitely without any deliberate action from the admin.
 
-## 26 June 2020
-__Status:__ This keeps puzzling me: __WHERE__ do photographers store their files today? Dropbox? Onedrive? S3? Flickr? Harddrives?
 
-__Story:__ In many parts of the world, uploading to the internet is slow. That means it doesn't work as a part of the primary, sequential workflow of a busy photographer. Dropbox and the other syncing tools have more or less solved this. Place your files somewhere (straight from the SD-Card), and the upload happens in the background over hours (or days!). So the next question puzzling me is: How important is integration with services like this?
+## 24 June 2020
+__Status:__ The converter is containerized and ready to go, but with support for basic file formats only. Read: it does not support RAW files. It does not support other color-spaces than RGB. It does not support other file types than JPEG 👎 . It will improve in the future.
+
+__Story:__ I discovered that the Python docker images are fairly big. My little converter that uses built-in ImageMagick and python comes out at a whopping 900+ Megabytes. I would like to see a smaller container, given that we will be scaling them up and down pretty quickly as files are ingested. I might have to port the converter code to another language to get the container smaller. GoLang could be an option, or Javascript on Node.JS. However, that is not important at the moment, much more important to focus on features. So putting this in the drawer for now.
+
+
+## 22 June 2020
+__Status:__ Quite some days of work has gone into this, and it is far from something others can use yet. (I started this work about a year ago, but have had little time to pull all the pieces together.) Individual components work and form a basic system. It is possible to deploy needed infrastructure in Azure, and if you can manually ingest files and run the container image, you will have a system that detects newly ingested files, picks them up, creates thumbnails and previews, and extracts exif and xmp metadata. Nothing to show what has happened though - no app, no website.
+
+__Story:__ I'm designing ironviper for running on Azure. The reason is that I know Azure in-depth, so I can move faster than on other cloud platforms. Also, the free offer is quite generous which allows you to run a test with no real cost, and the Azure Shell is a great experience for installing the software. After all, this project turns into more of an old-school "download, install, and run" software experience than a modern-world software as a service. The world has changed quite a bit lately, so it will be awesome anyway! 😸 
+
+I have not considered multi-cloud at this time. The tech available for running seamlessly across clouds will have higher runtime costs than services I can choose now that I'm thinking Azure only. Who knows, things may change in the future, or someone may chip in and help me port. This is OSS after all. 
+
+Programming-language wise I am keeping to dynamic languages, python for the (very) back-end, javascript (frontend and API) and shell scripts (for deployment). Let's see how far this takes me.
