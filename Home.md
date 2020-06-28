@@ -11,6 +11,5 @@ For the full story, read the [Journal](Journal).
 
 ## Developer Documentation
 
-Do you want to dive into the code or consider contributing to the project? Read the [Developer Documentation](Developer-Documentation).
-
-[Want to contribute?](Contributing-to-this-project)
+Do you want to dive into the code or consider contributing to the project? Read the [Developer Documentation](Developer-Documentation) to get stated. 
+Or [read about how to contribute](Contributing-to-this-project).
