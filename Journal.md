@@ -16,7 +16,7 @@ This journal is in reverse chronological order. For the full story, go to the bo
 
 ## 28 June 2020
 
-__Status:__ Been researching how to calculate hamming distance on perceptual hashes on very large datasets. Implemented basic handling of generic (unknown) file types; for now the system handles only jpegs.
+__Status:__ Been researching how to calculate hamming distance on perceptual hashes on very large datasets. Implemented basic handling of generic (unknown) file types; for now the system handles only jpegs. Deployment now works, fixed a few bugs. Still no working app, but we're getting closer. Working on a PoC for the frontend, so that we can show results. Next step is the converter container. Considering a big mug of coffee and an all-nighter to seal the deal...
 
 __Story:__ File types - we need to handle RAW and almost all image file types. This is quite boilerplate work, so at this time in the project I will focus on getting the scaffold to a place where all components work together before going down the (quite tedious) path of supporting all file types.
 
