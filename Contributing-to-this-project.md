@@ -13,3 +13,6 @@ I will require contributors to sign a CLA (Contributor License Agreement).
 
 ### What if you don't own my contributions?
 Please contact me via email so that we can find solutions for you to contribute!
+
+### Questions?
+Contact me via email christopher@frenning.com
