@@ -16,7 +16,11 @@ This journal is in reverse chronological order. For the full story, go to the bo
 
 ## 28 June 2020
 
-__Status:__ Been researching how to calculate hamming distance on 
+__Status:__ Been researching how to calculate hamming distance on perceptual hashes on very large datasets. Implemented basic handling of generic (unknown) file types; for now the system handles only jpegs.
+
+__Story:__ File types - we need to handle RAW and almost all image file types. This is quite boilerplate work, so at this time in the project I will focus on getting the scaffold to a place where all components work together before going down the (quite tedious) path of supporting all file types.
+
+_Interesting topic though:_ Dedupe is an important function, but quite compute intense in both calculating the hashes but specifically finding duplicates. Hamming Distance is the way to go for visual matching. There are other heuristics we can use as well, such as file hash (completely identical files, more common than you think), metadata id's and I believe also camera exif information on make, lens, datetime can be useful. Most are easy to implement, but calculating hamming distance is expensive, and especially challenging with the primitive services I've chosen so far. Thinking of this now as it may have impact on system architecture.
 
 ## 27 June 2020
 __Status:__ Added some sample files and ingest them when setup is done to test the system. Fixed a couple configuration loading bugs. Reversed the order of this journal. Restarting frontend and API scaffolding. Is python a better language for the API than javascript? #thoughts Working on deciding infrastructure for the frontend and API.
