@@ -12,4 +12,4 @@ I love starting over, so I'll consider creating a 'setup.sh --destroy' mode too 
 
 ## Contributing
 
-If you want to contribute, let me know! [DM me on Twitter](https://twitter.com/chrfrenning/) or [send me an email](mailto:christopher@frenning.com). I don't have contribution agreements in place yet, but we'll work something out.
+If you want to contribute, [read about how here](Contributing-to-this-project).
