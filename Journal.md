@@ -14,6 +14,12 @@ Hopefully, this project turns into something that can be valuable to the large c
 
 This journal is in reverse chronological order. For the full story, go to the bottom and read the section by section upwards.
 
+## 29 June 2020
+
+__Status:__ Building and deploying container to Azure Container Registry. Spinning up a so-called primary conversion instance, this will be the one that is always readily available. Note: this container does not stop atm. This means you have to manually stop it to avoid the costs of keeping it running.
+
+__Story:__ Discovered that container registry cost ~$5 per month. So, in thinking of operational cost, this equals the storage cost of about 300GB of files. And given that most users of this will run with one of the release versions, this is unnecessary cost. I will leave it as is for now, but once the project stabilizes I will push the main branch releases to Docker Hub and use that image instead to cut cost. Those interested in full control or customizing the project can run setup.sh with '--development' flag to deploy a custom image via Azure Container Instances. But that is a to-do for later.
+
 ## 28 June 2020
 
 __Status:__ Been researching how to calculate hamming distance on perceptual hashes on very large datasets. Implemented basic handling of generic (unknown) file types; for now the system handles only jpegs. Deployment now works, fixed a few bugs. Still no working app, but we're getting closer. Working on a PoC for the frontend, so that we can show results. Next step is the converter container. Considering a big mug of coffee and an all-nighter to seal the deal... Well, at least got the frontend working.
