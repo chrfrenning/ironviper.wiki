@@ -20,7 +20,7 @@ __Status:__ Still some stuff missing, but almost building, deploying and DOING s
 
 __Story:__ Not the most productive day, had an intense day at work and not much energy over. But I think I have done some nice improvements and bug fixes to move the project further ahead to a very early version that at least builds and deploys automatically. Why spend so much time on the scaffolding and build/deploy experience at this time? Well, experience has taught me that this will save a ton of time later in the project. Automated builds and deploys is not only making a product useable for just about anyone, but also helping developers, especially when we come to the point where we both want to add functionality and fixes bugs at the same time. Also, these things have a tendency to be pushed further and further into the future, or never tested properly. Having it in place early and testing continously makes sure the product is always available for anyone to test - which means we can share ideas, thoughts, plans and help make it better together! #iloveopensource
 
-Also, holiday :palm_tree is coming up, and with lockdown and stuff I will have much more time to work on this project over the next few weeks. Looking forward to it! :smile
+🌴 Also, holiday is coming up, and with lockdown and stuff I will have much more time to work on this project over the next few weeks. Looking forward to it!
 
 
 ## 29 June 2020
