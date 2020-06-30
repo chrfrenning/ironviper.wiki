@@ -14,6 +14,12 @@ Hopefully, this project turns into something that can be valuable to the large c
 
 This journal is in reverse chronological order. For the full story, go to the bottom and read the section by section upwards.
 
+## 30 June 2020
+
+__Status:__ UX enhancements to setup.sh script. New update.sh script for those wanting to customize. Scaffold for converter container auto-scaling. Bug fixes. Discovered I can't do docker build in Azure Shell. Concluded on frontend framework, will reveal what and why later. #staytuned
+
+__Story:__
+
 ## 29 June 2020
 
 __Status:__ Building and deploying container to Azure Container Registry. Spinning up a so-called primary conversion instance, this will be the one that is always readily available. Note: this container does not stop atm. This means you have to manually stop it to avoid the costs of keeping it running.
