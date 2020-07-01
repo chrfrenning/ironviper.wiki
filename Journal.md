@@ -14,6 +14,13 @@ Hopefully, this project turns into something that can be valuable to the large c
 
 This journal is in reverse chronological order. For the full story, go to the bottom and read the section by section upwards.
 
+## 1 July 2020
+
+__Status:__ Experiments on container scaling. New ./tools/scaleout.py for manually scaling out with one node.
+
+__Story:__ When new files are ingested into the system, we must ensure there is enough converters running to ingest the files quickly. A normal digital camera file now takes about 4 seconds to process, which means we can handle ~15 files per minute per container instance. I think I will go for a solution where the UI triggers a pre-start, container 0 (the first/default container) is ensured to be running when a new file hits the storage (safety mechanism as not all uploads will start in the UI) and further scaleout is handled by a timer-based function that will scale out if there is many files in the queue. It will check the queue length every minute, and add one container on each run if there is more than 15 files in the queue. Come to think of it, maybe the a single function can take care of all of this? Have to leave it here for now, will come back to this.
+
+
 ## 30 June 2020
 
 __Status:__ Still some stuff missing, but almost building, deploying and DOING something now... give me a few more hours... UX enhancements to setup.sh script. New update.sh script for those wanting to customize. Scaffold for converter container auto-scaling. Bug fixes. Discovered I can't do docker build in Azure Shell, using cloud build instead; that was a quick fix. Concluded on frontend framework, will reveal what and why later. #staytuned
