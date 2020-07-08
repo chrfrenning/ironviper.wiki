@@ -20,6 +20,8 @@ __Status:__ Had to pause a bit, busy summer vacay :) I considered Logic Apps for
 
 __Story:__ Startup and scaleout (up to 10 instances created by setup.sh) is handled by an Azure Function that runs every 15 seconds. This means it runs ~172.000 times in a month (still within the 1M free tier on Azure :). Most users won't ingest that many files a month, so it will be cheaper to just react to event notifications when a new file is ingested and make sure we have enough running containers then. But that optimization will have to wait for later; need to focus on some actual functionality now.
 
+10 instances maximum? This should be sufficient for most users. With an average ingestion time of 4 seconds for a digital camera negative (RAW file), you will be able to ingest about 1500 files in less than 10 minutes. If you are ingesting smaller files, much more than that. Want more speed you say? Simply create more containers using the same naming convention, and the scaleout script will automatically start them when needed. You can copy the code from setup.sh. (Idea: Create a python script to make this easier.)
+
 ## 1 July 2020
 
 __Status:__ Experiments on container scaling. New ./tools/scaleout.py for manually scaling out with one node.
