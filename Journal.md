@@ -14,6 +14,12 @@ Hopefully, this project turns into something that can be valuable to the large c
 
 This journal is in reverse chronological order. For the full story, go to the bottom and read the section by section upwards.
 
+## 6 July 2020
+
+__Status:__ Had to pause a bit, busy summer vacay :) I considered Logic Apps for auto-scaling of the containers, but being a programmer, found it easier to control this the way I wanted in code. Changed to Azure Functions, in place now but not tested for real.
+
+__Story:__ Startup and scaleout (up to 10 instances created by setup.sh) is handled by an Azure Function that runs every 15 seconds. This means it runs ~172.000 times in a month (still within the 1M free tier on Azure :). Most users won't ingest that many files a month, so it will be cheaper to just react to event notifications when a new file is ingested and make sure we have enough running containers then. But that optimization will have to wait for later; need to focus on some actual functionality now.
+
 ## 1 July 2020
 
 __Status:__ Experiments on container scaling. New ./tools/scaleout.py for manually scaling out with one node.
