@@ -14,6 +14,10 @@ Hopefully, this project turns into something that can be valuable to the large c
 
 This journal is in reverse chronological order. For the full story, go to the bottom and read the section by section upwards.
 
+## 24 July 2020
+
+__Status:__ Uploader maintains folder structure (same representation on blob store). Ingestion picks up path info and maintains folder structures, raw scaffold.
+
 ## 11 July 2020
 
 __Status:__ Just some small updates; uploader now writes original filename and modified time as metadata on the blob. Plus calculates checksums client side. Improvements to front end, detail view is scaffolded.
