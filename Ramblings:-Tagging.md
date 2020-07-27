@@ -33,3 +33,8 @@ Everyone wants their camera to store GPS coordinates, but there are other valuab
 1. Lens: is it a new shoot/series if you changed the lens? Maybe.
 1. Has a file been modified by Photoshop or similar tools? Indicates a preferred file.
 1. Has a file been viewed/downloaded more than its peers? Indicates a preferred file.
+
+
+#### Adding metadata or tagging?
+
+Lastly: I refuse to say "add metadata" anymore. Those days are over. Kids are tagging stuff. #newtimes
