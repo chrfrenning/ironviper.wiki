@@ -16,6 +16,25 @@ This journal is in reverse chronological order. For the full story, go to the bo
 
 ## 24 July 2020
 
+__Status:__ Split api and website for easier debugging, static website now contains url of api in /js/client-library.js (created during setup.sh). cors added, if --development specified will also include localhost:5500. New params to setup.sh --noclone (use current branch) and --development (for first time use, prep for dev work). Not much functionality, but what is there now works!
+
+__Story:__ PoC, MVP, or Agile? Well... I have made a lot of assumptions so far, and I am still challenged on details. My goal now is to provide a Proof of Concept - and determine to which extent I can build this system on the very basic services of Azure. What will the tradeoffs be? I really wanted to run everything through Functions and Proxies, but development turned out to be too hard. Will revisit this once I am in a more stable state, may be able to have one dev and one prod version once we're running with a proper clientside framework.
+
+What's the difference between a PoC and an MVP? As I see it, a PoC is the shortest way to a point where you prove if you can use a set of tools/technology to solve a task. The code will not be perfect, may not contain tests or proper error handling. Stuff may not make sense (or even be usable in the real world).
+
+An MVP on the other hand, should be coded well and on a stable platform, with the goal of providing a product that is useable. In other words, it should start up properly, keep running even under unexpected circumstances, but offer only the very minimum of features needed to give "business value".
+
+So here's the plan for this project:
+
+1. Create a PoC for an azure based, low cost, self-hosted raw-photo storage for enthusiast and professional photographers
+1. Test the market for interest in such solution. All my market research so far shows this is still an unsolved problem. The leaders in the market only support JPEG (!) and focus on presentation and sales.
+1. Figure out which features photographers want and need to make this system a big step up from generic services such as Dropbox, Onedrive, et al.
+1. Test assumption of self-hosting. Is this viable for a large number of users? Enough to make this worth the effort? Is there a viable SaaS model in this market, and if so, how can it be business-worthy? (There is such a long list of companies that have failed at this, and keep failing, most notably Flickr that never really turns out as profitable.)
+1. If I can solve the above (meaning there is 1) interest, there is 2) value to provide), how can I make sure this project can live on safely? Enough OSS enthusiasts to build a strong enough community? Donations? Business model?
+1. And finally, a guiding light: design the project from the bottom up so that if the project itself fails, users can continue using it in the current state and always access and use their files using generic and freely available tools.
+
+## 24 July 2020
+
 __Status:__ Uploader maintains folder structure (same representation on blob store). Ingestion picks up path info and maintains folder structures, raw scaffold. Command line args for upload.py (use -h for instructions)
 
 ## 11 July 2020
