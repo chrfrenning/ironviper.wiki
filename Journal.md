@@ -14,9 +14,17 @@ Hopefully, this project turns into something that can be valuable to the large c
 
 This journal is in reverse chronological order. For the full story, go to the bottom and read the section by section upwards.
 
+## 31 July 2020
+
+Finally Friday! And weather is great here in Norway, so time to clean up the terrace after weeks of rain. Weekend plan: work on this project from the cool of my garage, with intermittent pauses in the sun and two good mountain bike rides in the vicinity.
+
+Task for myself: Post a picture of the garage and working environment for this project!
+
+__Status:__ Scaffoldes python library for common code, converter is getting to the point where it needs to be refactored for readability, extensibility and testability. Sending NewFile and NewFolder events through eventgrid.
+
 ## 30 July 2020
 
-__Status:__ Forgot journaling for a few days. Been working a bit offline, time to bring this into the project. Main page is updated with prototype "Flow" layout. Think this will be preferred by many. Done stabilizing stuff, and prepped for extensibility. Creating cognitive services and eventgrid. Pushing new file+new folder events.
+__Status:__ Forgot journaling for a few days. Been working a bit offline, time to bring this into the project. Main page is updated with prototype "Flow" layout. Think this will be preferred by many. Done stabilizing stuff, and prepped for extensibility. Creating cognitive services and eventgrid.
 
 ## 24 July 2020
 
@@ -31,11 +39,11 @@ An MVP on the other hand, should be coded well and on a stable platform, with th
 So here's the plan for this project:
 
 1. Create a PoC for an azure based, low cost, self-hosted raw-photo storage for enthusiast and professional photographers
-1. Test the market for interest in such solution. All my market research so far shows this is still an unsolved problem. The leaders in the market only support JPEG (!) and focus on presentation and sales.
+1. Test the market for interest in such solution. All my market research so far shows this is still an unsolved problem. The leaders in the market only support JPEG (!) and focus on presentation and sales of your images, not tools that help with your workflow or daily tasks (hey: give me feedback if you believe I'm wrong).
 1. Figure out which features photographers want and need to make this system a big step up from generic services such as Dropbox, Onedrive, et al.
-1. Test assumption of self-hosting. Is this viable for a large number of users? Enough to make this worth the effort? Is there a viable SaaS model in this market, and if so, how can it be business-worthy? (There is such a long list of companies that have failed at this, and keep failing, most notably Flickr that never really turns out as profitable.)
-1. If I can solve the above (meaning there is 1) interest, there is 2) value to provide), how can I make sure this project can live on safely? Enough OSS enthusiasts to build a strong enough community? Donations? Business model?
-1. And finally, a guiding light: design the project from the bottom up so that if the project itself fails, users can continue using it in the current state and always access and use their files using generic and freely available tools.
+1. Test assumption of self-hosting. Is this viable for a large number of users? Enough to make this worth the effort? Can an Open Source project with no marketing reach far enough? Or is a SaaS-like model necessary to get a large user base? (There is such a long list of companies that have failed at this, and keep failing, most notably Flickr that never really turns out as profitable.)
+1. If I can solve the above (meaning there is 1) interest, there is 2) value to provide), how can I make sure this project can live on safely? Enough OSS enthusiasts to build a strong enough community? Donations? Much coffee?
+1. And finally, a guiding light: design the project from the bottom up so that if the project itself fails, users can continue using it in the current state and always access and use their files using generic and freely available, generic tools.
 
 ## 24 July 2020
 
