@@ -1,5 +1,3 @@
-## Ramblings on tagging of files
-
 In my 20+ year experience with asset management systems, I have not met more than a handful of people that actually enjoy adding metadata to files.
 I have however, met thousands that enjoy finding their stuff using metadata.
 
@@ -40,3 +38,5 @@ Everyone wants their camera to store GPS coordinates, but there are other valuab
 
 I have no goal of making this project into a metadata-tagging-powerhouse, there's other software out there that does it well.
 Also, I refuse to say "add metadata" anymore. Those days are over. Kids are tagging stuff. #newtimes It is really wonderful to think of how far you can get with even simple tagging mechanisms; think how powerful the tags are on Twitter and Instagram.
+
+Finally, AI based tagging has become extremely powerful. At the least, it should be used to do the hard work, then let people do the "final touch".
