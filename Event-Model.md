@@ -26,9 +26,9 @@ Why are we transitioning from one queue to another, you may ask? We *could* have
 
 ```
 json_payload = {
-    filename = '',
-    extension = '',
-    path = ''
+    'filename' = '',
+    'extension' = '',
+    'pat'h = ''
 }
 ```
 
