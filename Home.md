@@ -1,4 +1,5 @@
 ## Introduction
+<img src="https://chphno.blob.core.windows.net/ironviper-static/portrait.jpg" height="200" align="right">
 
 Sooo... here we are 👍 It's 2020 and there is still no obvious solution for professional photographers for storing large photo libraries. Most still rely on hard drives in closets, hopefully with some backup somewhere. Or using cloud-sync file storage services, with few or none photo-specific features. The commercial market is very fragmented, and over the years many have tried and few have succeeded in building viable business models.
 
