@@ -44,6 +44,6 @@ __What if you don't own my contributions?__ Please contact me via email so that 
 
 ## Questions - or just wanna talk?
 
-Contact me via email christopher@frenning.com or DM on twitter @chrfrenning.
+Contact me via email christopher@frenning.com, DM on twitter @chrfrenning, skype chrfrenning or call +410765180877.
 
 If you want to contribute, it may make sense to start a conversation, it can save us both time and get you off on the right foot.
