@@ -2,7 +2,7 @@ If you are a developer and want to contribute to this project, you are more than
 
 Feel free to open pull requests against the repo, I will happily review and merge.
 
-### Contributor License Agreement
+## Contributor License Agreement
 I will require contributors to sign a CLA (Contributor License Agreement). 
 
 1. I am using the Harmony licenses for this, download the correct template below: 
@@ -14,5 +14,5 @@ I will require contributors to sign a CLA (Contributor License Agreement).
 ### What if you don't own my contributions?
 Please contact me via email so that we can find solutions for you to contribute!
 
-### Questions?
+## Questions?
 Contact me via email christopher@frenning.com

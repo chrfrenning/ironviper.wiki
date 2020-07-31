@@ -14,6 +14,10 @@ Hopefully, this project turns into something that can be valuable to the large c
 
 This journal is in reverse chronological order. For the full story, go to the bottom and read the section by section upwards.
 
+## 30 July 2020
+
+__Status:__ Forgot journaling for a few days. Been working a bit offline, time to bring this into the project. Main page is updated with prototype "Flow" layout. Think this will be preferred by many. Done stabilizing stuff, and prepped for extensibility. Creating cognitive services and eventgrid. Pushing new file+new folder events.
+
 ## 24 July 2020
 
 __Status:__ Split api and website for easier debugging, static website now contains url of api in /js/client-library.js (created during setup.sh). cors added, if --development specified will also include localhost:5500. New params to setup.sh --noclone (use current branch) and --development (for first time use, prep for dev work). Not much functionality, but what is there now works!

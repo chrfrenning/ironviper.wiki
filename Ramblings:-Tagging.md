@@ -5,12 +5,12 @@ I have however, met thousands that enjoy finding their stuff using metadata.
 
 One of my returning questions have always been: How can we design for this?
 
-#### First, there are two ways to use metadata:
+### First, there are two ways to use metadata:
 
 1. Controlling workflow, such as culling to remove bad shots, selection of best shots, remembering actions (e.g. has sent this to client), rating (good, better, best), classification (e.g. front, back, side, bottom, top of product)
 2. Descriptive metadata (title, description, tags) to find stuff in large collections
 
-#### We should also ask: how do people find things?
+### We should also ask: how do people find things?
 
 Ever been looking around for that object you just KNOW is somewhere in your office?
 Or that receipt you just have to find to get an item repaired?
@@ -23,7 +23,7 @@ In my experience, we are pretty good at finding things _by relation_:
 1. We remember weather ("I put it in the back of the car because it was raining")
 1. We remember related objects ("I had it in the bag with that old swiss knife of yours")
 
-#### Metadata we don't value enough
+### Metadata we don't value enough
 
 Everyone wants their camera to store GPS coordinates, but there are other valuable metadata too that I think current systems don't value enough:
 
@@ -35,6 +35,6 @@ Everyone wants their camera to store GPS coordinates, but there are other valuab
 1. Has a file been viewed/downloaded more than its peers? Indicates a preferred file.
 
 
-#### Adding metadata or tagging?
+### Adding metadata or tagging?
 
 Lastly: I refuse to say "add metadata" anymore. Those days are over. Kids are tagging stuff. #newtimes
