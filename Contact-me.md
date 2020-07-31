@@ -1,9 +1,11 @@
+
+
 Do you want to help with this project?
 __All help is welcome!__
 
 It can be helpful to have a chat first, and here's how to contact me:
 
-|Christopher Frenning||
+|Christopher Frenning|<img src="https://chphno.blob.core.windows.net/ironviper-static/portrait.jpg" height="120">|
 |---|---|
 |Email|christopher@frenning.com|
 |Twitter|[@chrfrenning](https://twitter.com/chrfrenning)|
