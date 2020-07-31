@@ -1,7 +1,3 @@
-<img src="https://chphno.blob.core.windows.net/ironviper-static/portrait.jpg" height="200" align="right">
-
-
-
 This journal is in reverse chronological order. For the full story, go to the bottom and read the section by section upwards.
 
 ## 31 July 2020
@@ -11,6 +7,15 @@ Finally Friday! And weather is great here in Norway, so time to clean up the ter
 Task for myself: Post a picture of the garage and working environment for this project! ☑️ 
 
 __Status:__ Scaffoldes python library for common code, converter is getting to the point where it needs to be refactored for readability, extensibility and testability. Sending NewFile and NewFolder events through eventgrid.
+
+__Story:__ Didn't see that left hook coming... Turns out Docker cannot include files outside the directory of the Dockerfile, so my Python library thought does not work. Need to figure out best way forward, here's current options, none validated yet:
+
+1. A formal build step for the container, i.e. copy all required components to ./build/container and then build
+2. Ignore at the moment and reuse code by copy-paste methodology (fastest)
+3. Rethink the python lib and python code structure
+4. Move Dockerfile to the root of the project
+
+Off to a bike ride and then some coffee before I try to figure this one out.
 
 #### The startup garage
 
