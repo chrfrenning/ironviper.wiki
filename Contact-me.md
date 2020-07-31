@@ -1,5 +1,7 @@
 Do you want to help with this project?
-All help is welcome. It can be helpful to have a chat first, and here's how to contact me:
+__All help is welcome!__
+
+It can be helpful to have a chat first, and here's how to contact me:
 
 |Christopher Frenning||
 |---|---|
