@@ -3,7 +3,7 @@
 As I'm building this, adding random notes and stuff here.
 Mostly architectural documentation for now to help me remember why I built it the way I did and what I did sacrifice along the way.
 
-For the full story, read the [Journal](Journal).
+For the full story, read the [Journal](Journal). To see where this is heading, [read the roadmap](Roadmap).
 
 ## Architectural Documentation
 
