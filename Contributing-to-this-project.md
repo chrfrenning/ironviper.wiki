@@ -40,10 +40,9 @@ I will require contributors to sign a CLA (Contributor License Agreement).
 2. Sign each page and fill in the signature block on the last page
 3. Email it to me on christopher@frenning.com.
 
-### What if you don't own my contributions?
-Please contact me via email so that we can find solutions for you to contribute!
+__What if you don't own my contributions?__ Please contact me via email so that we can find solutions for you to contribute!
 
-## Questions?
+## Questions - or just wanna talk?
 
 Contact me via email christopher@frenning.com or DM on twitter @chrfrenning.
 
