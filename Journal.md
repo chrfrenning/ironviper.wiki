@@ -1,3 +1,5 @@
+<img src="https://chphno.blob.core.windows.net/ironviper-static/portrait.jpg" height="200" align="right">
+
 Sooo... here we are 👍 It's 2020 and there is still no obvious solution for professional photographers for storing large photo libraries. Most still rely on hard drives in closets, hopefully with some backup somewhere. Or using cloud-sync file storage services, with few or none photo-specific features. The commercial market is very fragmented, and over the years many have tried and few have succeeded in building viable business models.
 
 For more insight, [read David Coleman's blog on options for photo storage and backup](https://havecamerawilltravel.com/photographer/backing-up-photos-cloud/). It sums up the options very nicely and is up-to-date as of Jan 2020.
@@ -18,9 +20,27 @@ This journal is in reverse chronological order. For the full story, go to the bo
 
 Finally Friday! And weather is great here in Norway, so time to clean up the terrace after weeks of rain. Weekend plan: work on this project from the cool of my garage, with intermittent pauses in the sun and two good mountain bike rides in the vicinity.
 
-Task for myself: Post a picture of the garage and working environment for this project!
+Task for myself: Post a picture of the garage and working environment for this project! ☑️ 
 
 __Status:__ Scaffoldes python library for common code, converter is getting to the point where it needs to be refactored for readability, extensibility and testability. Sending NewFile and NewFolder events through eventgrid.
+
+#### The startup garage
+
+Every new project needs a garage to start in, right? True for this project too... Nice way to switch between day work and moonlighting project, plus during the summer holiday it has been a nice escape on warm days.
+
+<img src="https://chphno.blob.core.windows.net/ironviper-static/the-garage.jpg" width="400">
+
+The whole social-distancing and working from home deal with Covid has definitely affected the garage. Can you find?
+
+1. My outdoor activity?
+1. Caffeine dispenser(s?) for long night shifts?
+1. Electronics projects?
+1. My gym?
+1. Coding station?
+1. TV for learning more German?
+1. Sound for getting into the coding zone?
+1. Very infrequently used painting zone?
+1. My sons favorite soccer club?
 
 ## 30 July 2020
 
