@@ -1,5 +1,15 @@
 This journal is in reverse chronological order. For the full story, go to the bottom and read the section by section upwards.
 
+## 1 Aug 2020
+
+Saturday, and the Swiss National Day! Today we'll celebrate with a bonfire (late evening as it doesn't get dark here in Norway this time of year). Before that, trying to spend some minutes on progressing this project.
+
+Attempting to finalize the flow-grid, got stuck in some imagemagick, well, ehhh, dark magic? I'm guessing -auto-rotate is performed quite late in the processing pipeline, so my resizing dimensions were screwed up when processing portrait images from digital cameras. Fixing in create_thumbnails_mpr_optimized_new in converter.py.
+
+Also discovered ImageMagick by default writes JPEG. So far we've been double-compressing our renditions, which leads to quality loss. Now using the PPM format for the temporary in memory copy, which should both be faster and preserve quality better.
+
+__Status:__ (TBD)
+
 ## 31 July 2020
 
 Finally Friday! And weather is great here in Norway, so time to clean up the terrace after weeks of rain. Weekend plan: work on this project from the cool of my garage, with intermittent pauses in the sun and two good mountain bike rides in the vicinity.
