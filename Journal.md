@@ -1,14 +1,35 @@
 This journal is in reverse chronological order. For the full story, go to the bottom and read the section by section upwards.
 
+## 2 Aug 2020
+
+Investing another hour in the dark magick and finding optimal ways of using ImageMagick.
+
+While doing so, two random thoughts came up that I believe belong here in the journal:
+1. Smartphones are now our primary interfaces. They are portrait by default. This affects the photos people take, and also how we view and browse. I need to optimize for this experience when creating the grid and choosing thumbnail sizes.
+2. A classic desktop preview page is hard to design well for both portrait *and* landscape pictures, as they require different parts of the screen. When allocating a square for the image to live in, we end up with smaller photos than our screens would allow. Must investigate layout options that are optimized for the two, and see how that works out UX wise.
+
 ## 1 Aug 2020
 
 Saturday, and the Swiss National Day! Today we'll celebrate with a bonfire (late evening as it doesn't get dark here in Norway this time of year). Before that, trying to spend some minutes on progressing this project.
 
-Attempting to finalize the flow-grid, got stuck in some imagemagick, well, ehhh, dark magic? I'm guessing -auto-rotate is performed quite late in the processing pipeline, so my resizing dimensions were screwed up when processing portrait images from digital cameras. Fixing in create_thumbnails_mpr_optimized_new in converter.py.
+#### Dark magick
+Attempting to finalize the flow-grid, got stuck in some imagemagick, well, ehhh, dark magic? I'm guessing -auto-rotate is performed quite late in the processing pipeline, so my resizing dimensions were screwed up when processing portrait images from digital cameras.
 
-Also discovered ImageMagick by default writes JPEG. So far we've been double-compressing our renditions, which leads to quality loss. Now using the PPM format for the temporary in memory copy, which should both be faster and preserve quality better.
+Also discovered ImageMagick by default writes JPEG. So far we've been double-compressing our renditions, which leads to quality loss. Now using the PPM format for the temporary in memory copy, which should both be faster and preserve quality better. There may be a memory hit from this, need to investigate this.
 
-__Status:__ (TBD)
+- [ ] Check imagemagick memory usage during thumbnail creation
+
+#### What's a thumbnail, anyway?
+Just realized I carry 20 years of history with me when I selected the initial thumbnail and preview sizes. Gotta remember that an iPhone now has ~2500 pixels now, so we won't get very far with 200 pixels and that stuff... If we want to properly represent images, we need serious amounts of data!
+
+So why create small thumbnails? I do believe there is a reason for the smallest sizes still, and have a trump card up the sleeve that I will soon try in order to create an ultra-fast grid. This is one of the most important UX aspects of a photo library (ie how fast can you browse to *that one* photo you're looking for).
+
+1. Clients, especially phones, often have limited bandwidth - think 4G or worse, hotel wifi
+2. Egress bandwidth is a cost driver, so if you have millions of users, even thumbnails will add up and drive cost
+
+However, previews need to be high quality, and I've now corrected the rendition function to also create a version suitable for iPhone Xs Max.
+
+__Status:__ Nothing changed in the source, just theory this day.
 
 ## 31 July 2020
 
