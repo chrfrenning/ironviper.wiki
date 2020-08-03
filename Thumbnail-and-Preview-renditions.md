@@ -3,7 +3,7 @@ I'm starting some notes on thumbnail and preview sizes here, mostly to remember 
 |Pregenerated sizes||\|
 |---|---|---|
 |4K|3840x2160|Serves as the base for other sizes|
-|iPhone (Xs Max)|1242x2688|Assuming users will rotate screen to see landscape images|
+|iPhone (Xs Max)|2688x1242|Assuming users will rotate screen to see landscape images|
 |HD|1920x1080|Primary candidate for full-screen previews|
 |Flow Grid|?x400|Constant height for flow-grid layouts|
 |Column Grid|400x?|Constant width for column-grid layouts|
