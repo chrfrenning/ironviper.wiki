@@ -7,12 +7,15 @@ Although these Wikipedia articles are partly outdated, they do contain some usef
 
 However, they do not take into account how basic file sharing services have matured in terms of photo capabilities, which I'm trying to show in the table below. I am also including large, 
 
-|Name + URL|Folder/Hierarchical Structure|Album support|High-res zoom|File formats|RAW Support|Size restrictions|Storage restrictions|Upload/Download restrictions|Terms to take note of|Comments|
-|---|---|---|---|---|---|---|---|---|---|---|
-|Dropbox|Folders|Yes|Yes|Any|Yes, tested with Fuji RAF|TBD|Up to 3TB (Dropbox business with 3+ users offer more)|Unknown, next step read terms|TBD|Zoom unstable with GFV100 files|
-|Onedrive|Folders|Yes|No|Any|Yes, tested with Fuji RAF|TBD|Up to 1TB (Business with min 5 users can have up to 25TB per user by contacting Microsoft Support)|TBD|TBD||
-|Google Drive|Folders|No|Yes|Any|Yes, tested with Fuji RAF|TBD|Up to 30TB|TBD|TBD||
-|Adobe Lightroom (Cloud)|Folders with albums|Yes|Yes|Any|Yes, tested extensively|Unknown|100 GB on CC plan, 1TB on Photos plan, unknown how extension is purchased|TBD|Excellent photostream sorting options|
+|Name + URL|Folder/Hierarchical Structure|Album support|Sync Support|High-res zoom|File formats|RAW Support|Size restrictions|Storage restrictions|Upload/Download restrictions|Terms to take note of|Comments|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|Dropbox|Folders|Yes|Yes|Yes|Any|Yes, tested with Fuji RAF|TBD|Up to 3TB (Dropbox business with 3+ users offer more)|Unknown, next step read terms|TBD|Zoom unstable with GFV100 files|
+|Onedrive|Folders|Yes|Yes|No|Any|Yes, tested with Fuji RAF|TBD|Up to 1TB (Business with min 5 users can have up to 25TB per user by contacting Microsoft Support)|TBD|TBD||
+|Google Drive|Folders|No|Yes|Yes|Any|Yes, tested with Fuji RAF|TBD|Up to 30TB|TBD|TBD||
+|Adobe Lightroom (Cloud)|Folders with albums|Yes|No*|Yes|Any|Yes, tested extensively|Unknown|100 GB on CC plan, 1TB on Photos plan, unknown how extension is purchased|TBD||1) Excellent photostream sorting options. 2) Linked to Adobe software subscription, which may be considered a positive or negative depending on PoV.|
 |Flickr|
 |SmugMug|
-|Google Photos||||||||||Unable to access photos as files or sync to local computer as of year-old'ish change|
+|Google Photos|||No||||||||Unable to access photos as files or sync to local computer as of year-old'ish change|
+
+
+\* Lightroom syncs to local computers through the Lightroom application
