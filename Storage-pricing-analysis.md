@@ -91,7 +91,7 @@ Most photographers will store a large part of their collection through their ent
 
 \* Mean Time Between Failure means we must replace harddrives every five years to ensure safe storage. I have not included the management cost of this operation.
 
-\** Price based on [SanDisk Extreme 16GB SD-Card from Amazon](https://www.amazon.com/Tarjeta-memoria-Extreme-SanDisk-16GB/dp/B013CP3JDO/). Total of 200 SD Cards at $16.45 a piece. Some will fail over a 20-year period, and they may not even be readable with a modern computer 20 years from now, but including for reference as it is a very inexpensive option management wise - you will not use much time to manage the cards.
+\** Price based on [SanDisk Extreme 16GB SD-Card from Amazon](https://www.amazon.com/Tarjeta-memoria-Extreme-SanDisk-16GB/dp/B013CP3JDO/). Total of 200 SD Cards at $16.45 a piece. Some will fail over a 20-year period, and they may not even be readable with a modern computer 20 years from now, but including for reference as it is a very inexpensive option management wise - you will not use much time to manage the archiving of your files...
 
 
 
