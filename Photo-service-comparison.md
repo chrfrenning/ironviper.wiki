@@ -12,10 +12,15 @@ However, they do not take into account how basic file sharing services have matu
 |Dropbox|Folders|Yes|Yes|Yes|Any|Yes, tested with Fuji RAF|TBD|Up to 3TB (Dropbox business with 3+ users offer more)|Unknown, next step read terms|TBD|Zoom unstable with GFV100 files|
 |Onedrive|Folders|Yes|Yes|No|Any|Yes, tested with Fuji RAF|TBD|Up to 1TB (Business with min 5 users can have up to 25TB per user by contacting Microsoft Support)|TBD|TBD||
 |Google Drive|Folders|No|Yes|Yes|Any|Yes, tested with Fuji RAF|TBD|Up to 30TB|TBD|TBD||
-|Adobe Lightroom (Cloud)|Folders with albums|Yes|No*|Yes|Any|Yes, tested extensively|Unknown|100 GB on CC plan, 1TB on Photos plan, unknown how extension is purchased|TBD||1) Excellent photostream sorting options. 2) Linked to Adobe software subscription, which may be considered a positive or negative depending on PoV.|
+|Adobe Lightroom (Cloud)|Folders with albums|Yes|No (1)|Yes|Any|Yes, tested extensively|Unknown|100 GB on CC plan, 1TB on Photos plan, unknown how extension is purchased|TBD||Excellent photostream sorting/grouping options. Linked to Adobe software subscription, which may be considered a positive or negative depending on PoV.|
 |Flickr|
 |SmugMug|
 |Google Photos|||No||||||||Unable to access photos as files or sync to local computer as of year-old'ish change|
 
+### To-do's
+- [ ] Gather pricing and compare to CAPEX hardware investments - "drives stored in closet"
+- [ ] Test RAW functionality. Using adjustments e.g. from Capture One, Lightroom, Camera RAW or ignoring
+- [ ] Test grouping of files. RAW+JPEG+Audio bundles?
 
-\* Lightroom syncs to local computers through the Lightroom application
+### Remarks
+1. Lightroom syncs to local computers through the Lightroom application
