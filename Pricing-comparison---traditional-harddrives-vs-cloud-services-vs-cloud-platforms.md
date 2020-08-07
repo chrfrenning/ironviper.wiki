@@ -49,8 +49,10 @@ In addition to hidden costs mentioned above, you also get:
 
 One conclusion here is that we are not exactly comparing apples to apples - Microsoft includes Office, Google includes G-Suite. Most photographers will need (at least?) one of these packages anyway.
 
-Remarks: I have not read the Terms and Conditions of the services in detail. There may be limitations in bandwidth, upload speed, download restrictions, etc. Work to be done.
-
+**Remarks**
+* I have not read the Terms and Conditions of the services in detail. There may be limitations in bandwidth, upload speed, download restrictions, etc. Work to be done.
+* Microsoft's approach of a manual support process to release storage in 25TB increments is disturbing. Therefore, G-Suite seems to be the only viable option for storage beyond 20TB.
+* I have not tested any of these services with this amount of data. It is not unthinkable that a very large amount of files, beyond what normal users would have, can cause issues with their user interfaces, clients, syncing times, and so on. (This is one of the arguments towards the cloud platforms, they are proven during extreme conditions.)
 
 
 ### Cloud platforms
@@ -71,6 +73,21 @@ Hidden cost:
 
 \* AWS has an auto-tiering option which is interesting for photo-storage but not included in this comparison.
 \** GCP has nearline and coldline options, chosen Nearline in table above. Coldline is 81.92/month. TODO: understand differences.
+
+Remark: These services are proven for large-scale storage and access. There are no terms and conditions hindering you, but you will be charged for all use and access (although these costs are neglible compared to the raw storage cost over time).
+
+## The long run
+Most photographers will store a large part of their collection through their entire career, even if most files are accessed very infrequently. What does the above numbers look like in the long run?
+
+|Option|3 Years|5 Years*|20 Years*|
+|---|---|---|---|
+|Harddrives, 1 copy|$770.00|$1 540.00|$3 080.00|
+|Harddrives + backup|$1 540.00|$3 080.00|$6 160.00|
+|G-Suite|$2016|$3 360.00|$13 440.00|
+|Azure Cold|$11 206.80|$18 678.00|$74 712.00|
+|Azure Archive|$730,08|$1 216.80|$4 867.20|
+
+\* Mean Time Between Failure means we must replace harddrives every five years to ensure safe storage. I have not included the management cost of this operation.
 
 ## Conclusion
 
