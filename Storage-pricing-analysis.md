@@ -81,13 +81,19 @@ Most photographers will store a large part of their collection through their ent
 
 |Option|3 Years|5 Years*|20 Years*|
 |---|---|---|---|
-|Harddrives, 1 copy|$770.00|$1 540.00|$3 080.00|
-|Harddrives + backup|$1 540.00|$3 080.00|$6 160.00|
+|Harddrives, 1 copy*|$770.00|$1 540.00|$3 080.00|
+|Harddrives + backup*|$1 540.00|$3 080.00|$6 160.00|
 |G-Suite|$2016|$3 360.00|$13 440.00|
 |Azure Cold|$11 206.80|$18 678.00|$74 712.00|
 |Azure Archive|$730,08|$1 216.80|$4 867.20|
+|Buying new SD-Cards and just keeping them**|-|-|$6 580.00|
+|Netflix Standard|$467.64|$779.40|$3 117.60|
 
 \* Mean Time Between Failure means we must replace harddrives every five years to ensure safe storage. I have not included the management cost of this operation.
+
+\** Price based on [SanDisk Extreme 16GB SD-Card from Amazon](https://www.amazon.com/Tarjeta-memoria-Extreme-SanDisk-16GB/dp/B013CP3JDO/). Total of 200 SD Cards at $16.45 a piece. Some will fail over a 20-year period, and they may not even be readable with a modern computer 20 years from now, but including for reference as it is a very inexpensive option management wise - you will not use much time to manage the cards.
+
+
 
 ## Conclusion
 
