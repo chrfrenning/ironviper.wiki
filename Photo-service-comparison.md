@@ -20,7 +20,8 @@ However, they do not take into account how basic file sharing services have matu
 ### To-do's
 - [ ] Gather pricing and compare to CAPEX hardware investments - "drives stored in closet"
 - [ ] Test RAW functionality. Using adjustments e.g. from Capture One, Lightroom, Camera RAW or ignoring
-- [ ] Test grouping of files. RAW+JPEG+Audio bundles?
+- [ ] Test grouping of files. RAW+JPEG+Audio bundles?`
+- [ ] Test metadata on sharing/export. Does it keep author and copyright; links back to service?
 
 ### Remarks
 1. Lightroom syncs to local computers through the Lightroom application
