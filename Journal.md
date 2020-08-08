@@ -6,8 +6,8 @@ Nothing changed in source code this week, but that does not mean I have not been
 
 If you've read this journal so far, you will most likely enjoy my two draft articles from this week:
 
-* [Photo service comparison](../Photo-service-comparison)
-* [Storage pricing analysis](../Storage-pricing-analysis)
+* [Photo service comparison](./Photo-service-comparison)
+* [Storage pricing analysis](./Storage-pricing-analysis)
 
 They are not complete by any means, but I have gathered what I believe are the most important aspects of the photo services of 2020.
 
