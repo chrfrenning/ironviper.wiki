@@ -2,20 +2,21 @@ This journal is in reverse chronological order. For the full story, go to the bo
 
 ## 8 Aug 2020
 
-Nothing changed in source code this week, but that does not mean I have not been working. I started out by reading stories about open source projects and startups in this space, and, well... the news were not very promising. So many have failed at this over the years. So before just coding ahead, I thought it was time to revisit some of my assumptions and make sure I am moving ahead on the right track. After all, I will easily spend a year or two on coding this (knowing very much of my time is spent on day job and family), so better get it right at first try.
+Nothing changed in source code this week, but that does not mean I have not been working. I started out by reading stories about open source projects and startups in this space, and, well... the news was not very promising. So many have failed at this over the years. So before just coding on, I thought it was time to revisit some of my assumptions and make sure I am moving ahead on the right track. After all, I will easily spend a year or two on coding this just to get to a decent MVP (knowing very much of my time is spent on my day job and family), so better get it right at first try.
 
 If you've read this journal so far, you will most likely enjoy my two draft articles from this week:
 
 * [Photo service comparison](./Photo-service-comparison)
 * [Storage pricing analysis](./Storage-pricing-analysis)
 
-They are not complete by any means, but I have gathered what I believe are the most important aspects of the photo services of 2020.
+They are not complete by any means, but I have gathered what I believe are the most important aspects of the photo services of 2020. I will continue updating them as my initial thoughts and reactions mature.
 
-One project I was especially sad to see die is [Trovebox](https://en.wikipedia.org/wiki/Trovebox) which is also [hosted here on GitHub](https://github.com/photo). It had many of the same thoughts as I have had in making this project (open-source, self-hosted), but got lost on the way and is no longer actively maintained.
+One project I was especially sad to see die is [Trovebox](https://en.wikipedia.org/wiki/Trovebox) which is also [hosted here on GitHub](https://github.com/photo). It had many of the same thoughts as I have had in making this project (open-source, self-hosted), but got lost on the way and is no longer actively maintained. Given the time gone since the flame died, I haven't reached out to any of the funders, but if any of you that read this have insider information, I'd love to have a chat.
 
 Another [project that is actually promising is Piwigo](https://piwigo.org/). They have an open-source, self-hosted version and also a commercial SaaS service with same software. I have not tested Piwigo myself, and making that one of my next to-do's.
 
-- [ ] Install and test Piwigo
+- [x] Test SaaS version of Piwigo (no support for RAW files)
+- [ ] Install and test self-hosted Piwigo with aim of OSS contributions or fork
 
 If you read my conclusions on storage pricing, you will hopefully understand and agree with the following: for ironviper to become a success, we need to leverage the price levels available through archive storage. Therefore, **one of the basic requirements of this project must be to have an approach to hierarchical storage management that fits a photographers workflow.**
 
@@ -23,11 +24,11 @@ With that in place, this solution can compete with cloud services such as Dropbo
 
 Also, this gives ironviper a clear unique selling point: it must excel at managing hierarchical storage. This is not something you can build easily on top of an existing application; it must be built in from the ground up - both at the architecture and user experience levels.
 
-I'm definitely concluding that the audience for this project has narrowed somewhat. The user group must be defined as:
+My conclusion is that the audience for this project has narrowed somewhat with this new knowledge. The user group must now be defined as:
 
-> **Target audience:** Professional or enthusiast photographers with RAW collections of more than 20TB with need of a professional-level SLA backing their storage and sufficient technical savviness to self-host a solution in Azure
+> **Target audience:** Professional or enthusiast photographers with RAW collections of more than 20TB with the need of a professional-level SLA backing their storage and sufficient technical savviness to self-host a solution in Azure
 
-This is certainly narrowing the addressable market significantly, which can be one of the reasons why many companies have failed in this pursuit - it is hard to get the funding necessary to build a company if your addressable market is too small.
+This is certainly narrowing the addressable market significantly, which can be one of the reasons why many companies have failed in this pursuit - it is hard to get the funding necessary to build a company if your addressable market is too small. (Given the assumption that the consumer market is in the hands of the giants, a battle that can no longer be won.)
 
 But hey, my intention with this project was not to build a viable business, it was to have fun, keep my tech skills up to date, hopefully teach the community something, and (again hopefully) build something of value to a group I really enjoy working with.
 
