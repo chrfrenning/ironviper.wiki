@@ -88,6 +88,7 @@ Most photographers will store a large part of their collection through their ent
 |Azure Archive|$730,08|$1 216.80|$4 867.20|
 |Buying new SD-Cards and just keeping them**|-|-|$6 580.00|
 |Netflix Standard|$467.64|$779.40|$3 117.60|
+|A Starbucks Coffee a day ($2.75)|$3 011.25|$5 018.75|$20 075.00|
 
 \* Mean Time Between Failure means we must replace harddrives every five years to ensure safe storage. I have not included the management cost of this operation.
 
