@@ -15,7 +15,7 @@ However, they do not take into account how basic file sharing services have matu
 |Adobe Lightroom (Cloud)|Folders with albums|Yes|No (1)|Yes|Any|Yes, tested extensively|Unknown|100 GB on CC plan, 1TB on Photos plan, unknown how extension is purchased|TBD||Excellent photostream sorting/grouping options. Linked to Adobe software subscription, which may be considered a positive or negative depending on PoV.|
 |Flickr|
 |SmugMug|
-|Google Photos|||No||||||||Unable to access photos as files or sync to local computer as of year-old'ish change|
+|Google Photos|||No||||||||Unable to access photos as files or sync to local computer as of year-old'ish change. Accounts that are not logged into for 2 years will be deleted.|
 
 ### To-do's
 - [ ] Gather pricing and compare to CAPEX hardware investments - "drives stored in closet"
