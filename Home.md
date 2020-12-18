@@ -3,7 +3,7 @@
 
 Sooo... here we are 👍 It's 2020 and there is still no obvious solution for professional photographers for storing large photo libraries. Most still rely on hard drives in closets, hopefully with some backup somewhere. Or using cloud-sync file storage services, with few or none photo-specific features. The commercial market is very fragmented, and over the years many have tried and few have succeeded in building viable business models.
 
-For more insight, [read David Coleman's blog on options for photo storage and backup](https://havecamerawilltravel.com/photographer/backing-up-photos-cloud/). It sums up the options very nicely and is up-to-date as of Jan 2020.
+For more insight, [read David Coleman's blog on options for photo storage and backup](https://havecamerawilltravel.com/photographer/backing-up-photos-cloud/). It sums up the options very nicely and is up-to-date as of Jan 2020. The recent changes to Google Photos also triggered the conversation again, this time in [the Verge with a "How to choose a photo storage service"](https://www.theverge.com/21561171/photo-storage-service-google-amazon-flickr) article of Nov 2020.
 
 If you are making a living from photography, this is an important decision. And what decision you make have a big impact on how much time you must spend on administrative tasks rather than profit-generating tasks. And service pricing comes in: when you pay for a service month-by-month year-after-year, costs accumulate and make a difference. My conclusion: there is something to be desired. And... the most important question is:
 
