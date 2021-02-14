@@ -1,5 +1,12 @@
 This journal is in reverse chronological order. For the full story, go to the bottom and read the section by section upwards.
 
+## 14 Feb 2021
+
+Wow, what an autumn it has been. WFH and Lockdowns in combination with a tough workload at my dayjob stalled this project. It feels good to be back looking at the code and figuring out the next steps, but no news yet. I have a half-completed events model in place, but can't remember if it works or is broken, so making my goal this eve to figure that out, and see if the code can be merged. The goal with the event model is to make sure file conversion starts immediately after upload, even after long times of idleness, and that scale-out is as quick as possible if/when massive file uploads/ingestions are started.
+
+Also, this project obviously is not catching _any_ attention. If you are out there, let me know in the new Discussions feature here at GitHub. Just say Hi and how you came across this thing. OK?
+
+
 ## 8 Aug 2020
 
 Nothing changed in source code this week, but that does not mean I have not been working. I started out by reading stories about open source projects and startups in this space, and, well... the news was not very promising. So many have failed at this over the years. So before just coding on, I thought it was time to revisit some of my assumptions and make sure I am moving ahead on the right track. After all, I will easily spend a year or two on coding this just to get to a decent MVP (knowing very much of my time is spent on my day job and family), so better get it right at first try.
@@ -16,7 +23,7 @@ One project I was especially sad to see die is [Trovebox](https://en.wikipedia.o
 Another [project that is actually promising is Piwigo](https://piwigo.org/). They have an open-source, self-hosted version and also a commercial SaaS service with same software. I have not tested Piwigo myself, and making that one of my next to-do's.
 
 - [x] Test SaaS version of Piwigo (no support for RAW files)
-- [ ] Install and test self-hosted Piwigo with aim of OSS contributions or fork
+- [x] Install and test self-hosted Piwigo with aim of OSS contributions or fork
 
 If you read my conclusions on storage pricing, you will hopefully understand and agree with the following: for ironviper to become a success, we need to leverage the price levels available through archive storage. Therefore, **one of the basic requirements of this project must be to have an approach to hierarchical storage management that fits a photographers workflow.**
 
