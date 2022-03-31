@@ -4,6 +4,7 @@ Definitions: I am using the terms __cloud services__ for integrated services suc
 
 This is an early draft.
 
+Note (Mar 31,2022): GCP just announced a change to pricing models, with impact to nearline and coldline storage. Tables below need to be updated and this may shift towards a less favorable picture for GCP compared to the other hyperscalers.
 
 
 ### Physical storage, one copy
