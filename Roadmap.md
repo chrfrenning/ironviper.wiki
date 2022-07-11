@@ -13,7 +13,7 @@ In running this project, I will have milestones with Goals to complete (me) and 
 
 __Goal:__ Proving that using only "primitive" cloud services (in this case Azure Storage blob, tables, queues) and blob-tiering (hot, cool, archive) we can provide a solution with sufficient value and significant cost-saving over comparable alternatives, including support for RAW files. Prove Assumption #2 and #3.
 
-__Gate:__Start personally inviting industry experts and select photographers to test the solution for feedback. Prove Assumption #1 and #4. Gather knowledge for MVP requirements. Determine what is the minimum number of regular users required for project to be viable (see X in Milestone 2 Gate).
+__Gate:__ Start personally inviting industry experts and select photographers to test the solution for feedback. Prove Assumption #1 and #4. Gather knowledge for MVP requirements. Determine what is the minimum number of regular users required for project to be viable (see X in Milestone 2 Gate).
 
 Details of this phase are managed in [this project board](https://github.com/chrfrenning/ironviper/projects/1).
 

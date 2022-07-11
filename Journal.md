@@ -1,26 +1,109 @@
-Sooo... here we are 👍 It's 2020 and there is still no obvious solution for professional photographers for storing large photo libraries. Most still rely on hard drives in closets, hopefully with some backup somewhere. Or using cloud-sync file storage services, with few or none photo-specific features. The commercial market is very fragmented, and over the years many have tried and few have succeeded in building viable business models.
-
-For more insight, [read David Coleman's blog on options for photo storage and backup](https://havecamerawilltravel.com/photographer/backing-up-photos-cloud/). It sums up the options very nicely and is up-to-date as of Jan 2020.
-
-If you are making a living from photography, this is an important decision. And what decision you make have a big impact on how much time you must spend on administrative tasks rather than profit-generating tasks. And service pricing comes in: when you pay for a service month-by-month year-after-year, costs accumulate and make a difference. My conclusion: there is something to be desired. And... the most important question is:
-
-__Who can you trust to store your valuable photos? And how much are you willing to pay?__
-
-My goal with this project is to provide a solution for amateur and professional photographers, at least those with some extra enthusiasm and technical savviness. First and foremost focusing on __keeping costs low__. Using low-cost cloud storage, serverless processing, and __self-hosting__ there is no business model between you and the hyper-scale cloud provider, and __you keep full control of your data__. All open-source, completely free for you to use (apart from the storage and processing costs, that is). And most importantly: all files remain easily accessible should you choose to go another way in the future.
-
-But if there is no business model that works in this domain, why do I do this? I have worked in the digital image and video space since the 1990s and accumulated quite a bit of knowledge over the years. I also work with cloud technology on a daily basis, and the space is moving fast and offering new options. My day job is mostly orchestration of processes and people, so reason one to do this is that I need hobby projects to keep my technical savviness up-to-date. Secondly - and most importantly - I want to share my knowledge with the community. Time to give back, therefore I'll keep journalling through the project to explain the choices I make and why, hopefully that can be useful to someone out there.
-
-Hopefully, this project turns into something that can be valuable to the large community of enthusiasts and professional photographers out there.
-
 This journal is in reverse chronological order. For the full story, go to the bottom and read the section by section upwards.
+
+## 14 Feb 2021
+
+Wow, what an autumn it has been. WFH and Lockdowns in combination with a tough workload at my dayjob stalled this project. It feels good to be back looking at the code and figuring out the next steps, but no news yet. I have a half-completed events model in place, but can't remember if it works or is broken, so making my goal this eve to figure that out, and see if the code can be merged. The goal with the event model is to make sure file conversion starts immediately after upload, even after long times of idleness, and that scale-out is as quick as possible if/when massive file uploads/ingestions are started.
+
+Also, this project obviously is not catching _any_ attention. If you are out there, let me know in the new Discussions feature here at GitHub. Just say Hi and how you came across this thing. OK?
+
+
+## 8 Aug 2020
+
+Nothing changed in source code this week, but that does not mean I have not been working. I started out by reading stories about open source projects and startups in this space, and, well... the news was not very promising. So many have failed at this over the years. So before just coding on, I thought it was time to revisit some of my assumptions and make sure I am moving ahead on the right track. After all, I will easily spend a year or two on coding this just to get to a decent MVP (knowing very much of my time is spent on my day job and family), so better get it right at first try.
+
+If you've read this journal so far, you will most likely enjoy my two draft articles from this week:
+
+* [Photo service comparison](./Photo-service-comparison)
+* [Storage pricing analysis](./Storage-pricing-analysis)
+
+They are not complete by any means, but I have gathered what I believe are the most important aspects of the photo services of 2020. I will continue updating them as my initial thoughts and reactions mature.
+
+One project I was especially sad to see die is [Trovebox](https://en.wikipedia.org/wiki/Trovebox) which is also [hosted here on GitHub](https://github.com/photo). It had many of the same thoughts as I have had in making this project (open-source, self-hosted), but got lost on the way and is no longer actively maintained. Given the time gone since the flame died, I haven't reached out to any of the funders, but if any of you that read this have insider information, I'd love to have a chat.
+
+Another [project that is actually promising is Piwigo](https://piwigo.org/). They have an open-source, self-hosted version and also a commercial SaaS service with same software. I have not tested Piwigo myself, and making that one of my next to-do's.
+
+- [x] Test SaaS version of Piwigo (no support for RAW files)
+- [x] Install and test self-hosted Piwigo with aim of OSS contributions or fork
+
+If you read my conclusions on storage pricing, you will hopefully understand and agree with the following: for ironviper to become a success, we need to leverage the price levels available through archive storage. Therefore, **one of the basic requirements of this project must be to have an approach to hierarchical storage management that fits a photographers workflow.**
+
+With that in place, this solution can compete with cloud services such as Dropbox and Google Drive in terms of price, and beat them in terms of SLA (the SLAs backing cloud platforms far outperform those of the typical cloud services).
+
+Also, this gives ironviper a clear unique selling point: it must excel at managing hierarchical storage. This is not something you can build easily on top of an existing application; it must be built in from the ground up - both at the architecture and user experience levels.
+
+My conclusion is that the audience for this project has narrowed somewhat with this new knowledge. The user group must now be defined as:
+
+> **Target audience:** Professional or enthusiast photographers with RAW collections of more than 20TB with the need of a professional-level SLA backing their storage and sufficient technical savviness to self-host a solution in Azure
+
+This is certainly narrowing the addressable market significantly, which can be one of the reasons why many companies have failed in this pursuit - it is hard to get the funding necessary to build a company if your addressable market is too small. (Given the assumption that the consumer market is in the hands of the giants, a battle that can no longer be won.)
+
+But hey, my intention with this project was not to build a viable business, it was to have fun, keep my tech skills up to date, hopefully teach the community something, and (again hopefully) build something of value to a group I really enjoy working with.
+
+## 2 Aug 2020
+
+Investing another hour in the dark magick and finding optimal ways of using ImageMagick.
+
+While doing so, two random thoughts came up that I believe belong here in the journal:
+1. Smartphones are now our primary interfaces. They are portrait by default. This affects the photos people take, and also how we view and browse. I need to optimize for this experience when creating the grid and choosing thumbnail sizes.
+2. A classic desktop preview page is hard to design well for both portrait *and* landscape pictures, as they require different parts of the screen. When allocating a square for the image to live in, we end up with smaller photos than our screens would allow. Must investigate layout options that are optimized for the two, and see how that works out UX wise.
+
+## 1 Aug 2020
+
+Saturday, and the Swiss National Day! Today we'll celebrate with a bonfire (late evening as it doesn't get dark here in Norway this time of year). Before that, trying to spend some minutes on progressing this project.
+
+#### Dark magick
+Attempting to finalize the flow-grid, got stuck in some imagemagick, well, ehhh, dark magic? I'm guessing -auto-rotate is performed quite late in the processing pipeline, so my resizing dimensions were screwed up when processing portrait images from digital cameras.
+
+Also discovered ImageMagick by default writes JPEG. So far we've been double-compressing our renditions, which leads to quality loss. Now using the PPM format for the temporary in memory copy, which should both be faster and preserve quality better. There may be a memory hit from this, need to investigate this.
+
+- [ ] Check imagemagick memory usage during thumbnail creation
+
+#### What's a thumbnail, anyway?
+Just realized I carry 20 years of history with me when I selected the initial thumbnail and preview sizes. Gotta remember that an iPhone now has ~2500 pixels now, so we won't get very far with 200 pixels and that stuff... If we want to properly represent images, we need serious amounts of data!
+
+So why create small thumbnails? I do believe there is a reason for the smallest sizes still, and have a trump card up the sleeve that I will soon try in order to create an ultra-fast grid. This is one of the most important UX aspects of a photo library (ie how fast can you browse to *that one* photo you're looking for).
+
+1. Clients, especially phones, often have limited bandwidth - think 4G or worse, hotel wifi
+2. Egress bandwidth is a cost driver, so if you have millions of users, even thumbnails will add up and drive cost
+
+However, previews need to be high quality, and I've now corrected the rendition function to also create a version suitable for iPhone Xs Max.
+
+__Status:__ Nothing changed in the source, just theory this day.
 
 ## 31 July 2020
 
 Finally Friday! And weather is great here in Norway, so time to clean up the terrace after weeks of rain. Weekend plan: work on this project from the cool of my garage, with intermittent pauses in the sun and two good mountain bike rides in the vicinity.
 
-Task for myself: Post a picture of the garage and working environment for this project!
+Task for myself: Post a picture of the garage and working environment for this project! ☑️ 
 
 __Status:__ Scaffoldes python library for common code, converter is getting to the point where it needs to be refactored for readability, extensibility and testability. Sending NewFile and NewFolder events through eventgrid.
+
+__Story:__ Didn't see that left hook coming... Turns out Docker cannot include files outside the directory of the Dockerfile, so my Python library thought does not work. Need to figure out best way forward, here's current options, none validated yet:
+
+1. A formal build step for the container, i.e. copy all required components to ./build/container and then build
+2. Ignore at the moment and reuse code by copy-paste methodology (fastest)
+3. Rethink the python lib and python code structure
+4. Move Dockerfile to the root of the project
+
+Off to a bike ride and then some coffee before I try to figure this one out.
+
+#### The startup garage
+
+Every new project needs a garage to start in, right? True for this project too... Nice way to switch between day work and moonlighting project, plus during the summer holiday it has been a nice escape on warm days.
+
+<img src="https://chphno.blob.core.windows.net/ironviper-static/the-garage.jpg" width="400">
+
+The whole social-distancing and working from home deal with Covid has definitely affected the garage. Can you find?
+
+1. My outdoor activity?
+1. Caffeine dispenser(s?) for long night shifts?
+1. Electronics projects?
+1. My gym?
+1. Coding station?
+1. TV for learning more German?
+1. Sound for getting into the coding zone?
+1. Very infrequently used painting zone?
+1. My sons favorite soccer club?
 
 ## 30 July 2020
 
