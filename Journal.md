@@ -1,5 +1,12 @@
 This journal is in reverse chronological order. For the full story, go to the bottom and read the section by section upwards.
 
+## 11 July 2022 (eve)
+Yes, software rot and vermin removed from the code base. Weird how half-finished work combined with two years of upgrades to just about every tool and framework just causes a seemingly infinite list of todo's. Now this stuff is working again, and I've also added a number of insignificant improvements. Important thing is that this is now a base I can continue working from.
+
+One big surprise has been limitations to Cognitive Services. Really great initiatives on Responsible AI and the requirement to sign formal contracts (or even apply for permission to use certain features) means automatic deployment is no longer possible, which is a significant setback to my plans. Will require some research to figure out how to go about this. I was planning to build in face recognition, as organizing and searching by people is very useful - I may have to reconsider that now.
+
+Next step now is to build a solid structure around folders and files, and a basic UI that allows drag'n'drop uploads through a web browser.
+
 ## 11 July 2022
 This has been one intense weekend of work - there was almost two full years of software rot that had to be cleaned up to kick some life into this project again. I haven't touched this in 17 months according to Git, and things have changed a bit. setup.sh is working again; the converter is compiling with Python3 and I'm introducing an API using DotNet Core and the Minimal API framework. I've also started building the UI using React. Lets see where the next weeks and months take this. Goal just now is to wire it all up and ensure smooth uploads through the browser and features to maintain a folder structure.
 
