@@ -1,5 +1,8 @@
 This journal is in reverse chronological order. For the full story, go to the bottom and read the section by section upwards.
 
+## 11 July 2022
+This has been one intense weekend of work - there was almost two full years of software rot that had to be cleaned up to kick some life into this project again. I haven't touched this in 17 months according to Git, and things have changed a bit. setup.sh is working again; the converter is compiling with Python3 and I'm introducing an API using DotNet Core and the Minimal API framework. I've also started building the UI using React. Lets see where the next weeks and months take this. Goal just now is to wire it all up and ensure smooth uploads through the browser and features to maintain a folder structure.
+
 ## 14 Feb 2021
 
 Wow, what an autumn it has been. WFH and Lockdowns in combination with a tough workload at my dayjob stalled this project. It feels good to be back looking at the code and figuring out the next steps, but no news yet. I have a half-completed events model in place, but can't remember if it works or is broken, so making my goal this eve to figure that out, and see if the code can be merged. The goal with the event model is to make sure file conversion starts immediately after upload, even after long times of idleness, and that scale-out is as quick as possible if/when massive file uploads/ingestions are started.
