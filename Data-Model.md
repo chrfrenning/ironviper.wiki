@@ -8,7 +8,9 @@
 * Opinionated and tactical on metadata for feature support and to maintain reasonably sized search indexes
 
 
-## Tree table
+## Forest table
+
+Will hold multiple trees, most notably the folder tree (which is the primary tree for organization of files).
 
 |Field|Example|Description|
 |-|-|-|
@@ -18,13 +20,13 @@
 |Parent|Nk3E9oeo3|ID of the parent node|
 |...|n/a|Various metadata to be added later|
 
-## Folders table (rename to treeitems?)
+## Leaves table (rename to treeitems?)
 
 |Field|Example|Description|
 |-|-|-|
-|PartitionKey|folder id||
+|PartitionKey|tree-node-id, ie folder-id from RowKey in the forest table||
 |RowKey|27j-S6fvV2o|file id|
-|...|n/a|Copy of all fields from the files table|
+|...|n/a|Copy of all fields from the files table except the large metadata fields exif, iptc and xmp|
 
 ## Files table
 
