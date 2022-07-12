@@ -1,5 +1,8 @@
 This journal is in reverse chronological order. For the full story, go to the bottom and read the section by section upwards.
 
+## 12 July 2022
+Implementing a new system for folders that can also serve other tree structures in the future. I place each tree in the forest, literally, the `forest` table. Files will be leaves in the, yes correct!, the `leaves` table. This is in place in the dotnet api scaffold, and used a long hour to implement this in python too today so the converter can use it. I do not want to make the converter dependent upon the api, and now regret that I have python in the converter as that forces me to duplicate implementations like this. But I won't prioritize rewriting the converter at this time; it is way more important to get to a PoC stage.
+
 ## 11 July 2022 (eve)
 Yes, software rot and vermin removed from the code base. Weird how half-finished work combined with two years of upgrades to just about every tool and framework just causes a seemingly infinite list of todo's. Now this stuff is working again, and I've also added a number of insignificant improvements. Important thing is that this is now a base I can continue working from.
 
