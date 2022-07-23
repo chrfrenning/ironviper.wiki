@@ -1,5 +1,12 @@
 This journal is in reverse chronological order. For the full story, go to the bottom and read the section by section upwards.
 
+## 23 July 2022
+Things are spinning and working again - and I've landed on React+Typescript for the frontend and DotNet for the API. I've chosen Material Design for the user interface, this should be familiar for you Android users out there. The UI components are from mui.com. We're at the point where folder structure is shown, files are shown in a very ugly thumbnail grid, and you can drag'n'drop files into the grid to uload them (yes, the converter is also back in shape now).
+
+BTW: Getting rid of a full year or so of software rot was ugly, so I am now working in the scratchpad branch. I will create a big PR into main once this is ready to be installed and actually used by someone and squash merge my ugly git commit history.
+
+This is fun!
+
 ## 12 July 2022
 Implementing a new system for folders that can also serve other tree structures in the future. I place each tree in the forest, literally, the `forest` table. Files will be leaves in the, yes correct!, the `leaves` table. This is in place in the dotnet api scaffold, and used a long hour to implement this in python too today so the converter can use it. I do not want to make the converter dependent upon the api, and now regret that I have python in the converter as that forces me to duplicate implementations like this. But I won't prioritize rewriting the converter at this time; it is way more important to get to a PoC stage.
 
